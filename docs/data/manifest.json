@@ -1,6 +1,12 @@
 {
-  "data_id": "b243a88100d4f1f9",
+  "data_id": "a5d0990ae484cb1d",
   "dates": [
+    {
+      "available": true,
+      "date": "2026-12-02",
+      "file": "data/2026-12-02.json",
+      "sha256": "a5d0990ae484cb1df7386bb8f79a6173e1db12fb558458cea518cc50eafd49f8"
+    },
     {
       "available": true,
       "date": "2026-12-01",
@@ -24,17 +30,11 @@
       "date": "2026-11-28",
       "file": "data/2026-11-28.json",
       "sha256": "cf0b5a9b8f5eb62ee3b5e4665a97c38d25fc6f3814007dea1a48e59ec9f8f7d6"
-    },
-    {
-      "available": true,
-      "date": "2026-11-27",
-      "file": "data/2026-11-27.json",
-      "sha256": "c66d8a9c7ba8f4d794fa9b0bf2dcdb074b987a06851bd1f5c95c226582e1f600"
     }
   ],
   "history_days": 5,
-  "latest": "2026-12-01",
-  "run_id": "r20261201-c98-v99",
+  "latest": "2026-12-02",
+  "run_id": "r20261202-c100-v101",
   "schema_version": 1,
   "site_url": "https://tracker.nightcore.com/",
   "timezone": "Europe/Madrid"
