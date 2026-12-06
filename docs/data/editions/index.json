@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "file": "data/editions/2026-12-06.json",
+      "page": "editions/2026-12-06.html",
+      "sha256": "e7d59ecd33323e88e1faba3128cacd4faf6df58f4476903079e626691c414a2d",
+      "url": "https://tracker.nightcore.com/editions/2026-12-06.html",
+      "verified": true
+    },
+    {
       "date": "2026-12-05",
       "file": "data/editions/2026-12-05.json",
       "page": "editions/2026-12-05.html",
@@ -417,7 +425,7 @@
       "verified": false
     }
   ],
-  "latest": "2026-12-05",
+  "latest": "2026-12-06",
   "schema_version": 1,
   "site_url": "https://tracker.nightcore.com/",
   "timezone": "Europe/Madrid"
