@@ -1,0 +1,1046 @@
+{
+  "collection_run": {
+    "id": "r20261223-c145-v146",
+    "verified": true
+  },
+  "coverage": {
+    "channels": 295,
+    "channels_measured": 288,
+    "excluded_shorts": 12827,
+    "negative_corrections": 60,
+    "new_uploads": 463,
+    "videos": 135563,
+    "videos_measured": 133450
+  },
+  "data_as_of": "2026-12-23T09:07:19Z",
+  "methodology": {
+    "breakout_channel_max_age_days": 548,
+    "breakout_channel_min_start_views": 100000,
+    "breakout_channels_metric": "young_channel_gain_x_growth",
+    "breakout_launch_days": 14,
+    "breakout_metric": "views_vs_channel_norm",
+    "breakout_min_lift": 2,
+    "breakout_min_views": 300,
+    "breakout_per_channel": 1,
+    "breakout_smoothing_views": 100,
+    "channel_metric": "channel_total_views",
+    "content_scope": "long_form_videos",
+    "max_window_shift_hours": 72.0,
+    "tolerance_hours": 6.0
+  },
+  "new_channels": [
+    {
+      "avatar_url": "https://yt3.ggpht.com/RQx8bwJgh9H9YcIpMvvB1BfdCK7hKN_4togudQ_tZD1lyD6jygjsS0miUNOP4NNuyGPhuysF=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCebohLaHl6QPFELMvKolRhw",
+      "name": "Kaori Ariu",
+      "rank": 1,
+      "url": "https://www.youtube.com/channel/UCebohLaHl6QPFELMvKolRhw",
+      "youtube_created_at": "2026-11-15T08:29:36Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/vw54ZqbKMxEGfV0umOPEpEhD5QGba4xeHMbDMvfvLF-oPX-bGhi7u0H7MTDQvpaFFrGu10oq5Lg=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCN5yiu2knZfKOpWCFTpdt9w",
+      "name": "Raj Kumar",
+      "rank": 2,
+      "url": "https://www.youtube.com/channel/UCN5yiu2knZfKOpWCFTpdt9w",
+      "youtube_created_at": "2026-11-03T10:30:36Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/4nWYnvlRbjq-36rfA2oPOtZdI96piXgfonsXbRK449pCa8Dj4Fpkbnj3YrV21SbqECkGRzmD=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCo0XzHABt3p5sVFizEutX5Q",
+      "name": "KiraWave",
+      "rank": 3,
+      "url": "https://www.youtube.com/channel/UCo0XzHABt3p5sVFizEutX5Q",
+      "youtube_created_at": "2026-10-23T13:29:53Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/XmyZjDaEOXiMx9e5TLkD8GQ1aC8wAOmi0jYefzJlMZclQK9Gso1uqirGxYATneULAgr7tf4b8A=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCCk05ecIP9C5o9X0rOEeQ7g",
+      "name": "Lucya",
+      "rank": 4,
+      "url": "https://www.youtube.com/channel/UCCk05ecIP9C5o9X0rOEeQ7g",
+      "youtube_created_at": "2026-10-22T04:14:02Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/33pZzz-Rjpifei6wJn1ei7bjWYYiRyJrI5JdLfF8XPrHlR2kBO5uWdg8tmviHblScAsZyYph87I=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCLUpDdgT76SmtVpC5jrSHJg",
+      "name": "Elsy",
+      "rank": 5,
+      "url": "https://www.youtube.com/channel/UCLUpDdgT76SmtVpC5jrSHJg",
+      "youtube_created_at": "2026-10-18T12:55:05Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/rHxbLkegtmUeOvYIHr4M43lqpxNwjzH2yRSPOVW8R0QQkLtqjmnR0zahlk-CxkxK-DrCc-SoayM=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCkWxxT4adtmE1T7IP0-rghQ",
+      "name": "Briar",
+      "rank": 6,
+      "url": "https://www.youtube.com/channel/UCkWxxT4adtmE1T7IP0-rghQ",
+      "youtube_created_at": "2026-10-16T08:05:35Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/o4v3SeqESojjBDRhTyCs6slMt_lccgpLqbMZ8RlvXrPi0YrbjZ85ywodX4fdIibf7eZqge5XQA=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCWLuRg52_sH5XfS6WlGOKkg",
+      "name": "Mika Chan",
+      "rank": 7,
+      "url": "https://www.youtube.com/channel/UCWLuRg52_sH5XfS6WlGOKkg",
+      "youtube_created_at": "2026-10-09T18:18:12Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/W5AhJTGwAeHwSNulY75R5LqVd7jfFAfVl2SX0XF9b1BGQwARPX2Q3ffL2AoqxgvhT102-NBVpQ=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UC01pwD31jIIdOnNKcMlBtow",
+      "name": "Arity Chill",
+      "rank": 8,
+      "url": "https://www.youtube.com/channel/UC01pwD31jIIdOnNKcMlBtow",
+      "youtube_created_at": "2026-10-07T01:02:37Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/PKCzHG43Ycq6hm4EXnWoBjSa-EaP03a0e7O73k5uzYbcuvsRVx4lg1Hugo-rPz5HmEc_W79FAA=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCfPWfeBowworLixR90HJpig",
+      "name": "They Feared America",
+      "rank": 9,
+      "url": "https://www.youtube.com/channel/UCfPWfeBowworLixR90HJpig",
+      "youtube_created_at": "2026-10-07T00:29:17Z"
+    },
+    {
+      "avatar_url": "https://yt3.ggpht.com/GpdW7NjsTF7x0n47dr6CpbWDjmwNoOYgHkEhm3xDYYjl5l4DrXA8vhWphvTWub-WtP6uY5WYGA=s240-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCUwiiCrcm2ZfhvyFYbUWRZg",
+      "name": "Moon Nigthcore",
+      "rank": 10,
+      "url": "https://www.youtube.com/channel/UCUwiiCrcm2ZfhvyFYbUWRZg",
+      "youtube_created_at": "2026-10-06T12:29:45Z"
+    }
+  ],
+  "ranking_date": "2026-12-23",
+  "rankings": {
+    "breakout_channels": [
+      {
+        "avatar_url": "https://yt3.ggpht.com/_k81yJnohoQwyBnyeuU7MWF1Y1HopzTggE-Uyn7EQadCgbDXZ1sj0i7PXxbwXV6Q2eW_U-gun8o=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCs1bDhqvzMpd0uZOUKSCSow",
+        "first_upload_on": "2026-09-09",
+        "growth_pct": 27.4,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 1
+        },
+        "name": "Aria Chan Music",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 1,
+        "subscribers": 4690,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/q4PsvlheM98/hqdefault.jpg",
+          "title": "Nightcore - Mashup Nhạc Hot TikTok 2026 (Style Thazh x Đông) - Inso🎼",
+          "url": "https://www.youtube.com/watch?v=q4PsvlheM98",
+          "video_id": "q4PsvlheM98",
+          "views_gained": 45120
+        },
+        "url": "https://www.youtube.com/channel/UCs1bDhqvzMpd0uZOUKSCSow",
+        "views": 1851818,
+        "views_gained": 398414,
+        "views_start": 1453404
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/8UE4h_MsE1gwsY3YQ1lAF_yJ_ZHQqQaEf0fK6-2-_WcRoGzkVrv835kd_iWWOLn4NI0_qS_Idw=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UC4j0CCokiu_n4DL0aTlvvQQ",
+        "first_upload_on": "2026-03-31",
+        "growth_pct": 6.9,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 2
+        },
+        "name": "MIRAIVOLT",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 2,
+        "subscribers": 4980,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/Ll4H4gIFzWo/hqdefault.jpg",
+          "title": "Nightcore – You're Gonna Go Far, Kid (Female Version) | Celtic Rock",
+          "url": "https://www.youtube.com/watch?v=Ll4H4gIFzWo",
+          "video_id": "Ll4H4gIFzWo",
+          "views_gained": 40009
+        },
+        "url": "https://www.youtube.com/channel/UC4j0CCokiu_n4DL0aTlvvQQ",
+        "views": 6502765,
+        "views_gained": 418752,
+        "views_start": 6084013
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/usL8nXyj9yNueL3xS6xnk59IhPn4QaF0hRcxTz-8Xqkp8Uhy4sMlGCN22NUjTQpS5N1c4ZozZ6E=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCo6xB2xb8bzFyXb6mHv0WcA",
+        "first_upload_on": "2026-07-18",
+        "growth_pct": 18.5,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 3
+        },
+        "name": "littlest myena",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 3,
+        "subscribers": 721,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/FI-qXmaTytg/hqdefault.jpg",
+          "title": "♪₊° PARTY NIGHTCORE MIX⋆·˚ ༘ *VOL.2🐇",
+          "url": "https://www.youtube.com/watch?v=FI-qXmaTytg",
+          "video_id": "FI-qXmaTytg",
+          "views_gained": 62734
+        },
+        "url": "https://www.youtube.com/channel/UCo6xB2xb8bzFyXb6mHv0WcA",
+        "views": 454714,
+        "views_gained": 71137,
+        "views_start": 383577
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/CkHX8IPBN1Fbo1Hme5MfZJpeg3-hvpvmej_ZbwxBdWW8V-zy0H8or1-rsUM--ZR3IQYdz6XWNg=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCvOO8Mp81I32hm3VDXgXh6g",
+        "first_upload_on": "2026-08-20",
+        "growth_pct": 16.7,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 4
+        },
+        "name": "Etethia",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 4,
+        "subscribers": 981,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/Zu8Nu1OsAr8/hqdefault.jpg",
+          "title": "Nightcore - The Hero (Nathan Wagner)",
+          "url": "https://www.youtube.com/watch?v=Zu8Nu1OsAr8",
+          "video_id": "Zu8Nu1OsAr8",
+          "views_gained": 362
+        },
+        "url": "https://www.youtube.com/channel/UCvOO8Mp81I32hm3VDXgXh6g",
+        "views": 534177,
+        "views_gained": 76610,
+        "views_start": 457567
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/g2_sGI8jVsZ-t6muZw-zp7ex6Id1eLzvWvj8pd331dfYdmDmiX9bSoKmz0Re0I8FwmzbbSl4QA=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCr5E5v72Z3olMhYMwipXhrA",
+        "first_upload_on": "2026-01-18",
+        "growth_pct": 9.3,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 6
+        },
+        "name": "ForeverSkirk",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 5,
+        "subscribers": 2580,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/vHsXY_pAKFA/hqdefault.jpg",
+          "title": "Nightcore - In the name of love (Lyrics)",
+          "url": "https://www.youtube.com/watch?v=vHsXY_pAKFA",
+          "video_id": "vHsXY_pAKFA",
+          "views_gained": 95559
+        },
+        "url": "https://www.youtube.com/channel/UCr5E5v72Z3olMhYMwipXhrA",
+        "views": 1195011,
+        "views_gained": 102171,
+        "views_start": 1092840
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/Z_YKPrHlI_-nqZJS-7AvAvSeDqZGx0SAubz4OCYq25eHN6-WrZf0Czm-KtZnWnGbbGp9HQ_4=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCEY5o0kYU6vK7jAfv1H3oCQ",
+        "first_upload_on": "2025-09-28",
+        "growth_pct": 6.1,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 7
+        },
+        "name": "angeldelaferrere2005",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 6,
+        "subscribers": 23100,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/XSe1RncOjIc/hqdefault.jpg",
+          "title": "monster, how should i feel (CUMBIA NIGHTCORE)",
+          "url": "https://www.youtube.com/watch?v=XSe1RncOjIc",
+          "video_id": "XSe1RncOjIc",
+          "views_gained": 41940
+        },
+        "url": "https://www.youtube.com/channel/UCEY5o0kYU6vK7jAfv1H3oCQ",
+        "views": 2541624,
+        "views_gained": 146892,
+        "views_start": 2394732
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/o4v3SeqESojjBDRhTyCs6slMt_lccgpLqbMZ8RlvXrPi0YrbjZ85ywodX4fdIibf7eZqge5XQA=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCWLuRg52_sH5XfS6WlGOKkg",
+        "first_upload_on": "2026-11-10",
+        "growth_pct": 24.6,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 5
+        },
+        "name": "Mika Chan",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 7,
+        "subscribers": 659,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/H9SvihHR5bc/hqdefault.jpg",
+          "title": "Nightcore - I Wanna Be Your Slave (But it hits hard) (Lyrics)",
+          "url": "https://www.youtube.com/watch?v=H9SvihHR5bc",
+          "video_id": "H9SvihHR5bc",
+          "views_gained": 7967
+        },
+        "url": "https://www.youtube.com/channel/UCWLuRg52_sH5XfS6WlGOKkg",
+        "views": 160606,
+        "views_gained": 31688,
+        "views_start": 128918
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/WWiRUvA9RiXlK_g1np5366WKFZDSjAJ_of955jRqrMp3viRL9FDOy7rwAWDUpM2hfoj4G17adQ=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCNczgETGJOF6zHQJIpfvDyg",
+        "first_upload_on": "2026-06-28",
+        "growth_pct": 8.5,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 8
+        },
+        "name": "Charlie:33",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 8,
+        "subscribers": 1290,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/MGth3mfs1S4/hqdefault.jpg",
+          "title": "⟪Nightcore⟫ Duyên trời lấy 2 - Chung Thanh Duy ⟬WM Remix⟭",
+          "url": "https://www.youtube.com/watch?v=MGth3mfs1S4",
+          "video_id": "MGth3mfs1S4",
+          "views_gained": 12873
+        },
+        "url": "https://www.youtube.com/channel/UCNczgETGJOF6zHQJIpfvDyg",
+        "views": 978109,
+        "views_gained": 76597,
+        "views_start": 901512
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/RQx8bwJgh9H9YcIpMvvB1BfdCK7hKN_4togudQ_tZD1lyD6jygjsS0miUNOP4NNuyGPhuysF=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCebohLaHl6QPFELMvKolRhw",
+        "first_upload_on": "2026-11-16",
+        "growth_pct": 22.5,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 10
+        },
+        "name": "Kaori Ariu",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 9,
+        "subscribers": 184,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/otlhfC_zqac/hqdefault.jpg",
+          "title": "Nightcore - Your Love Is My Drug | Kesha [Sped Up]",
+          "url": "https://www.youtube.com/watch?v=otlhfC_zqac",
+          "video_id": "otlhfC_zqac",
+          "views_gained": 2964
+        },
+        "url": "https://www.youtube.com/channel/UCebohLaHl6QPFELMvKolRhw",
+        "views": 132614,
+        "views_gained": 24370,
+        "views_start": 108244
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/rTU82xHcjU5QcjvQXTybOsL7G-Nb48o97viseJVN2pYeTPgDrFG3CyPzkeH60_w90JoCaoqTGQ=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCgUa8N8DPpbh8bPRQuWV6Ew",
+        "first_upload_on": "2026-08-20",
+        "growth_pct": 6.2,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 24
+        },
+        "name": "Kun • Nightcore",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 10,
+        "subscribers": 1180,
+        "top_song": {
+          "thumbnail_url": "https://i.ytimg.com/vi/yDFFcVJaGwc/hqdefault.jpg",
+          "title": "Nightcore - Sơn Thủy Trùng Mây x Thủy Chung x Yến Vô Hiết (Vietz x Wi. Remix)",
+          "url": "https://www.youtube.com/watch?v=yDFFcVJaGwc",
+          "video_id": "yDFFcVJaGwc",
+          "views_gained": 15119
+        },
+        "url": "https://www.youtube.com/channel/UCgUa8N8DPpbh8bPRQuWV6Ew",
+        "views": 1137995,
+        "views_gained": 66779,
+        "views_start": 1071216
+      }
+    ],
+    "channels": [
+      {
+        "avatar_url": "https://yt3.ggpht.com/gBT0Eb4xKnFu-c9xFD3KeVdIftc8GAUPFnR7CiW8izZGNt5ecSW9-W6eRlhq_Gc3gvkpUMnDeg=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCXhxZkigzlQMsRSla5vq4ow",
+        "growth_pct": 0.3,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 1
+        },
+        "name": "Eiden XII",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 1,
+        "subscribers": 1270000,
+        "url": "https://www.youtube.com/channel/UCXhxZkigzlQMsRSla5vq4ow",
+        "views": 900073609,
+        "views_gained": 2955308,
+        "views_start": 897118301
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/fArjiOmS3nBDsD7DkE7RjBGB45600jPryZZ9E_KGBnDZEILukls59yGB5BF4-SuNiIWs6MYsKA=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCBVVFXMWtQJzneuuWOg6j4g",
+        "growth_pct": 0.5,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 2
+        },
+        "name": "Kenke",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 2,
+        "subscribers": 399000,
+        "url": "https://www.youtube.com/channel/UCBVVFXMWtQJzneuuWOg6j4g",
+        "views": 518522290,
+        "views_gained": 2564298,
+        "views_start": 515957992
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/wxeXqwnCypNRR-PcnI0xb4ZUKTNVd9Vn1LrfHjVNpVe0reaRP8YRrXKOkms2c7wE0X4wul6H=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCPMhsGX1A6aPmpFPRWJUkag",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 5
+        },
+        "name": "Sinnon Nightcore",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 3,
+        "subscribers": 2360000,
+        "url": "https://www.youtube.com/channel/UCPMhsGX1A6aPmpFPRWJUkag",
+        "views": 1336539823,
+        "views_gained": 1958732,
+        "views_start": 1334581091
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/nll0GYpWHTkEcPM_2L07vesrl8-KVLRJKzeXP8a41VVXOHSToEaOw7wA7zNoJbaunMUOpchAXA=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCeZje_7vr6CPK9vPQDfV3WA",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 3
+        },
+        "name": "Syrex",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 4,
+        "subscribers": 1900000,
+        "url": "https://www.youtube.com/channel/UCeZje_7vr6CPK9vPQDfV3WA",
+        "views": 1950860198,
+        "views_gained": 1931618,
+        "views_start": 1948928580
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/ytc/AIdro_l_QN_56zGmh849Wdlpep3PJWE2f38ld7-KxEOKwC6Qqdg=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCKKP4nA488RovLmzpY6Sv6w",
+        "growth_pct": 0.5,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 4
+        },
+        "name": "Nightcore Venyx",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 5,
+        "subscribers": 207000,
+        "url": "https://www.youtube.com/channel/UCKKP4nA488RovLmzpY6Sv6w",
+        "views": 323135585,
+        "views_gained": 1522131,
+        "views_start": 321613454
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/OrzsFwcFHuxMx_jvEuD0w4cZZR6Y_GLi3MF_xeyg-b9-QE1ofZwMreozTIyXK6NRVr4Ah-vN4Q=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCa_G98Swt2hVmKlj8_yWLdg",
+        "growth_pct": 1.0,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 6
+        },
+        "name": "AnS Nightcore",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 6,
+        "subscribers": 214000,
+        "url": "https://www.youtube.com/channel/UCa_G98Swt2hVmKlj8_yWLdg",
+        "views": 106350592,
+        "views_gained": 1076246,
+        "views_start": 105274346
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/EUS_kZlhBfMFKInAEbJ3SIu3oBY4zm8HAHuST0lq0xTJQKJihn--DA_D5_dMGMZwpY2CMhMuZvw=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCPwndiuAdJMB6OyAs1Ou4dw",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 7
+        },
+        "name": "U N D E R D O G S.",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 7,
+        "subscribers": 1970000,
+        "url": "https://www.youtube.com/channel/UCPwndiuAdJMB6OyAs1Ou4dw",
+        "views": 1824230396,
+        "views_gained": 975055,
+        "views_start": 1823255341
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/_yZ86M5d-K9a9E4J2QwYJjsSNSmUHPkjkF2bIV2O94k5zi6znoMurxgZ1NMlhQKiXiUd0NoTWw=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCl2fdq_CzdrDhauV85aXQDQ",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 8
+        },
+        "name": "Zen - Kun",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 8,
+        "subscribers": 2110000,
+        "url": "https://www.youtube.com/channel/UCl2fdq_CzdrDhauV85aXQDQ",
+        "views": 1728895333,
+        "views_gained": 957999,
+        "views_start": 1727937334
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/UbOQj81mzxRbzM-shjJpzrcR3SdJN6KNP8nD1Xr0H_FMIZT2Y-IeiKlZaZ61BW3FhfQlbxJXmg=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCVX4_aohMOOC5hbojezKpeQ",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 10
+        },
+        "name": "Nightcore Lab",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 9,
+        "subscribers": 1910000,
+        "url": "https://www.youtube.com/channel/UCVX4_aohMOOC5hbojezKpeQ",
+        "views": 1313202765,
+        "views_gained": 832943,
+        "views_start": 1312369822
+      },
+      {
+        "avatar_url": "https://yt3.ggpht.com/ytc/AIdro_nwXbkKBws3SYF3bflhbwf-PW2zgtAX9isJ0MBpL4u207Q=s240-c-k-c0x00ffffff-no-rj",
+        "channel_id": "UCrG8mytOLrC_t5vu7To4ajA",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 9
+        },
+        "name": "Cherry 葵",
+        "observed_end": "2026-12-23T07:04:06Z",
+        "observed_start": "2026-12-16T07:03:52Z",
+        "rank": 10,
+        "subscribers": 952000,
+        "url": "https://www.youtube.com/channel/UCrG8mytOLrC_t5vu7To4ajA",
+        "views": 972283034,
+        "views_gained": 814057,
+        "views_start": 971468977
+      }
+    ],
+    "growth": [
+      {
+        "above_expected_pct": 2334.5,
+        "age_days": 13,
+        "channel_id": "UCSNGW10NwMWVntzTgehHFQQ",
+        "channel_name": "Azusa",
+        "expected_views": 4259,
+        "growth_pct": 327.4,
+        "measured_views": 106020,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 1
+        },
+        "observed_end": "2026-12-23T09:06:26Z",
+        "observed_start": "2026-12-16T09:04:46Z",
+        "phase": "launch",
+        "published_on": "2026-12-10",
+        "rank": 1,
+        "score": 3.192328,
+        "thumbnail_url": "https://i.ytimg.com/vi/Z-j4d0uvqNs/hqdefault.jpg",
+        "title": "Nightcore Songs Mix 2026 ♫ Nightcore Gaming Music Mix ♫ Best of Gaming Music 2026",
+        "url": "https://www.youtube.com/watch?v=Z-j4d0uvqNs",
+        "video_id": "Z-j4d0uvqNs",
+        "views": 106020,
+        "views_gained": 81212,
+        "views_start": 24808
+      },
+      {
+        "above_expected_pct": 1112.7,
+        "age_days": 12,
+        "channel_id": "UCeOPWyPmpHF_bZufqV_4MGQ",
+        "channel_name": "𝐍𝐜 𝐋𝐲𝐫𝐚☆",
+        "expected_views": 271,
+        "growth_pct": 37.9,
+        "measured_views": 4399,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 2
+        },
+        "observed_end": "2026-12-23T09:06:44Z",
+        "observed_start": "2026-12-16T09:05:04Z",
+        "phase": "launch",
+        "published_on": "2026-12-11",
+        "rank": 2,
+        "score": 2.495408,
+        "thumbnail_url": "https://i.ytimg.com/vi/Q1cl1mkyaag/hqdefault.jpg",
+        "title": "‹Nightcore› - SugarCrash!",
+        "url": "https://www.youtube.com/watch?v=Q1cl1mkyaag",
+        "video_id": "Q1cl1mkyaag",
+        "views": 4399,
+        "views_gained": 1210,
+        "views_start": 3189
+      },
+      {
+        "above_expected_pct": 953.3,
+        "age_days": 6,
+        "channel_id": "UCdxVJeKMLdPABrShCk3tFgQ",
+        "channel_name": "JamyPower Nightcore",
+        "expected_views": 575,
+        "growth_pct": null,
+        "measured_views": 7010,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 3
+        },
+        "observed_end": "2026-12-23T09:06:46Z",
+        "observed_start": null,
+        "phase": "launch",
+        "published_on": "2026-12-17",
+        "rank": 3,
+        "score": 2.354545,
+        "thumbnail_url": "https://i.ytimg.com/vi/asIYa4JVnwE/hqdefault.jpg",
+        "title": "Nightcore - DEMON'S SHOT - (Aiobahn, DEMONDICE) (Lyrics)",
+        "url": "https://www.youtube.com/watch?v=asIYa4JVnwE",
+        "video_id": "asIYa4JVnwE",
+        "views": 7010,
+        "views_gained": null,
+        "views_start": null
+      },
+      {
+        "above_expected_pct": 651.3,
+        "age_days": 8,
+        "channel_id": "UCYtjaRrjgkwlFM8HmSm61Rw",
+        "channel_name": "Nightcore Synapx",
+        "expected_views": 337,
+        "growth_pct": 2110.4,
+        "measured_views": 3183,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 4
+        },
+        "observed_end": "2026-12-23T09:06:43Z",
+        "observed_start": "2026-12-16T09:05:03Z",
+        "phase": "launch",
+        "published_on": "2026-12-15",
+        "rank": 4,
+        "score": 2.01658,
+        "thumbnail_url": "https://i.ytimg.com/vi/APWXBZswGh4/hqdefault.jpg",
+        "title": "Nightcore – Pretty Little Nightmare (Lyrics)",
+        "url": "https://www.youtube.com/watch?v=APWXBZswGh4",
+        "video_id": "APWXBZswGh4",
+        "views": 3183,
+        "views_gained": 3039,
+        "views_start": 144
+      },
+      {
+        "above_expected_pct": 192.9,
+        "age_days": 2710,
+        "channel_id": "UCCbiAHfZ3rN31e72hrJizoA",
+        "channel_name": "Music Genesis",
+        "expected_views": 1662,
+        "growth_pct": 0.1,
+        "measured_views": 5061,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 5
+        },
+        "observed_end": "2026-12-23T09:06:13Z",
+        "observed_start": "2026-12-16T09:04:33Z",
+        "phase": "catalog",
+        "published_on": "2019-07-23",
+        "rank": 5,
+        "score": 1.779343,
+        "thumbnail_url": "https://i.ytimg.com/vi/jq1FGKIPh2A/hqdefault.jpg",
+        "title": "Jump Up, Super Star! - Nightcore (VGR) Mahito Yokota",
+        "url": "https://www.youtube.com/watch?v=jq1FGKIPh2A",
+        "video_id": "jq1FGKIPh2A",
+        "views": 4071080,
+        "views_gained": 5061,
+        "views_start": 4066019
+      },
+      {
+        "above_expected_pct": 489.2,
+        "age_days": 3,
+        "channel_id": "UCebohLaHl6QPFELMvKolRhw",
+        "channel_name": "Kaori Ariu",
+        "expected_views": 420,
+        "growth_pct": null,
+        "measured_views": 2964,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 12
+        },
+        "observed_end": "2026-12-23T09:06:56Z",
+        "observed_start": null,
+        "phase": "launch",
+        "published_on": "2026-12-20",
+        "rank": 6,
+        "score": 1.773648,
+        "thumbnail_url": "https://i.ytimg.com/vi/otlhfC_zqac/hqdefault.jpg",
+        "title": "Nightcore - Your Love Is My Drug | Kesha [Sped Up]",
+        "url": "https://www.youtube.com/watch?v=otlhfC_zqac",
+        "video_id": "otlhfC_zqac",
+        "views": 2964,
+        "views_gained": null,
+        "views_start": null
+      },
+      {
+        "above_expected_pct": 484.1,
+        "age_days": 12,
+        "channel_id": "UCmfulgQUe8ZzBV5qkeVVqOA",
+        "channel_name": "Unknown Sounds",
+        "expected_views": 656,
+        "growth_pct": 19.8,
+        "measured_views": 4316,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 6
+        },
+        "observed_end": "2026-12-23T09:06:36Z",
+        "observed_start": "2026-12-16T09:04:56Z",
+        "phase": "launch",
+        "published_on": "2026-12-11",
+        "rank": 7,
+        "score": 1.764948,
+        "thumbnail_url": "https://i.ytimg.com/vi/ryscr43yoGI/hqdefault.jpg",
+        "title": "[Nightcore] - You're Gonna Go Far Kid. (lyrics)\"",
+        "url": "https://www.youtube.com/watch?v=ryscr43yoGI",
+        "video_id": "ryscr43yoGI",
+        "views": 4316,
+        "views_gained": 714,
+        "views_start": 3602
+      },
+      {
+        "above_expected_pct": 259.3,
+        "age_days": 169,
+        "channel_id": "UCylqELHSHq_zIL-GKEDwe4w",
+        "channel_name": "NIGHTCORE YUI",
+        "expected_views": 1745,
+        "growth_pct": 4.2,
+        "measured_views": 6529,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 14
+        },
+        "observed_end": "2026-12-23T08:53:44Z",
+        "observed_start": "2026-12-16T08:52:33Z",
+        "phase": "catalog",
+        "published_on": "2026-07-07",
+        "rank": 8,
+        "score": 1.752774,
+        "thumbnail_url": "https://i.ytimg.com/vi/rtCnstbGAL8/hqdefault.jpg",
+        "title": "Nightcore - On The Floor (blueberry, Muffin, Dayana Cover)",
+        "url": "https://www.youtube.com/watch?v=rtCnstbGAL8",
+        "video_id": "rtCnstbGAL8",
+        "views": 162226,
+        "views_gained": 6529,
+        "views_start": 155697
+      },
+      {
+        "above_expected_pct": 446.9,
+        "age_days": 2,
+        "channel_id": "UCWWQDW392lZgKUVCY27HsKQ",
+        "channel_name": "For Fake's Sake",
+        "expected_views": 828,
+        "growth_pct": null,
+        "measured_views": 4975,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 20
+        },
+        "observed_end": "2026-12-23T09:07:03Z",
+        "observed_start": null,
+        "phase": "launch",
+        "published_on": "2026-12-21",
+        "rank": 9,
+        "score": 1.69905,
+        "thumbnail_url": "https://i.ytimg.com/vi/smJdkdJmt-o/hqdefault.jpg",
+        "title": "Nightcore - Numb (Female Version) (Lyrics)",
+        "url": "https://www.youtube.com/watch?v=smJdkdJmt-o",
+        "video_id": "smJdkdJmt-o",
+        "views": 4975,
+        "views_gained": null,
+        "views_start": null
+      },
+      {
+        "above_expected_pct": 291.4,
+        "age_days": 1158,
+        "channel_id": "UC1fdI9dnfurmbZ0WlvXtS0g",
+        "channel_name": "BUZZ AMV's ルール",
+        "expected_views": 250,
+        "growth_pct": 0.5,
+        "measured_views": 1270,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 8
+        },
+        "observed_end": "2026-12-23T08:55:25Z",
+        "observed_start": "2026-12-16T08:54:10Z",
+        "phase": "catalog",
+        "published_on": "2023-10-22",
+        "rank": 10,
+        "score": 1.695308,
+        "thumbnail_url": "https://i.ytimg.com/vi/SPvm5retQxc/hqdefault.jpg",
+        "title": "Nightcore - Mi Mi Mi - (Lyrics) - By Zeus",
+        "url": "https://www.youtube.com/watch?v=SPvm5retQxc",
+        "video_id": "SPvm5retQxc",
+        "views": 263730,
+        "views_gained": 1270,
+        "views_start": 262460
+      }
+    ],
+    "songs": [
+      {
+        "channel_id": "UC5HUS1c5OK4iES3iRMQnooQ",
+        "channel_name": "RubyChan's Nightcore",
+        "growth_pct": 2.0,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 1
+        },
+        "observed_end": "2026-12-23T08:40:28Z",
+        "observed_start": "2026-12-16T08:39:59Z",
+        "published_on": "2023-09-10",
+        "rank": 1,
+        "thumbnail_url": "https://i.ytimg.com/vi/u9zVhsyV8qc/hqdefault.jpg",
+        "title": "Nightcore - Sweet Little Bumblebee (Lyrics)",
+        "url": "https://www.youtube.com/watch?v=u9zVhsyV8qc",
+        "video_id": "u9zVhsyV8qc",
+        "views": 46514778,
+        "views_gained": 922755,
+        "views_start": 45592023
+      },
+      {
+        "channel_id": "UCXhxZkigzlQMsRSla5vq4ow",
+        "channel_name": "Eiden XII",
+        "growth_pct": 45.7,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 2
+        },
+        "observed_end": "2026-12-23T09:05:29Z",
+        "observed_start": "2026-12-16T09:03:51Z",
+        "published_on": "2026-11-27",
+        "rank": 2,
+        "thumbnail_url": "https://i.ytimg.com/vi/qumVFLBj_5E/hqdefault.jpg",
+        "title": "Nightcore - You're Gonna Go Far, Kid (Female Version)",
+        "url": "https://www.youtube.com/watch?v=qumVFLBj_5E",
+        "video_id": "qumVFLBj_5E",
+        "views": 1299618,
+        "views_gained": 407455,
+        "views_start": 892163
+      },
+      {
+        "channel_id": "UC1Isl5kPQCsiBvqUdMhM0qw",
+        "channel_name": "CUTLoveRx",
+        "growth_pct": 0.1,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 3
+        },
+        "observed_end": "2026-12-23T08:41:06Z",
+        "observed_start": "2026-12-16T08:40:35Z",
+        "published_on": "2012-02-15",
+        "rank": 3,
+        "thumbnail_url": "https://i.ytimg.com/vi/cvaIgq5j2Q8/hqdefault.jpg",
+        "title": "Nightcore - Angel With A Shotgun",
+        "url": "https://www.youtube.com/watch?v=cvaIgq5j2Q8",
+        "video_id": "cvaIgq5j2Q8",
+        "views": 279901817,
+        "views_gained": 301563,
+        "views_start": 279600254
+      },
+      {
+        "channel_id": "UCa_G98Swt2hVmKlj8_yWLdg",
+        "channel_name": "AnS Nightcore",
+        "growth_pct": 0.3,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 4
+        },
+        "observed_end": "2026-12-23T09:06:27Z",
+        "observed_start": "2026-12-16T09:04:47Z",
+        "published_on": "2018-04-29",
+        "rank": 4,
+        "thumbnail_url": "https://i.ytimg.com/vi/N5HxbW_OcJI/hqdefault.jpg",
+        "title": "Nightcore - 夢と葉桜 // Yume To Hazakura「 ヲタみん // Wotamin Cover 」Original song by: 青木月光 // Aoki Gekkoh",
+        "url": "https://www.youtube.com/watch?v=N5HxbW_OcJI",
+        "video_id": "N5HxbW_OcJI",
+        "views": 106481425,
+        "views_gained": 274287,
+        "views_start": 106207138
+      },
+      {
+        "channel_id": "UCkZSsVotFjw2KKYbcyL7lmA",
+        "channel_name": "AliceBloodRabbit",
+        "growth_pct": 0.2,
+        "movement": {
+          "kind": "same",
+          "previous_rank": 5
+        },
+        "observed_end": "2026-12-23T08:39:56Z",
+        "observed_start": "2026-12-16T08:39:29Z",
+        "published_on": "2011-10-05",
+        "rank": 5,
+        "thumbnail_url": "https://i.ytimg.com/vi/cmlCuzn_mqI/hqdefault.jpg",
+        "title": "Nightcore - Bad boy",
+        "url": "https://www.youtube.com/watch?v=cmlCuzn_mqI",
+        "video_id": "cmlCuzn_mqI",
+        "views": 129228454,
+        "views_gained": 208706,
+        "views_start": 129019748
+      },
+      {
+        "channel_id": "UCxGWi9Li-zk2hMbUO3JfV6A",
+        "channel_name": "AJ DiSpirito",
+        "growth_pct": 0.6,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 7
+        },
+        "observed_end": "2026-12-23T08:42:31Z",
+        "observed_start": "2026-12-16T08:41:56Z",
+        "published_on": "2024-08-30",
+        "rank": 6,
+        "thumbnail_url": "https://i.ytimg.com/vi/lNoUP579nQ8/hqdefault.jpg",
+        "title": "♫BITE ME♫ 「Nightcore」 → AJ DiSpirito ft. Zephyrianna ♡【LYRICS】",
+        "url": "https://www.youtube.com/watch?v=lNoUP579nQ8",
+        "video_id": "lNoUP579nQ8",
+        "views": 32808955,
+        "views_gained": 189456,
+        "views_start": 32619499
+      },
+      {
+        "channel_id": "UCnCawYHBIeE4zkVlMByfm-Q",
+        "channel_name": "NAOMI",
+        "growth_pct": 4.5,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 6
+        },
+        "observed_end": "2026-12-23T08:50:13Z",
+        "observed_start": "2026-12-16T08:49:13Z",
+        "published_on": "2025-08-06",
+        "rank": 7,
+        "thumbnail_url": "https://i.ytimg.com/vi/sBNZcSp4pxY/hqdefault.jpg",
+        "title": "erika - I don’t know ( Nightcore )",
+        "url": "https://www.youtube.com/watch?v=sBNZcSp4pxY",
+        "video_id": "sBNZcSp4pxY",
+        "views": 4331539,
+        "views_gained": 186919,
+        "views_start": 4144620
+      },
+      {
+        "channel_id": "UCXhxZkigzlQMsRSla5vq4ow",
+        "channel_name": "Eiden XII",
+        "growth_pct": 6.5,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 11
+        },
+        "observed_end": "2026-12-23T08:59:01Z",
+        "observed_start": "2026-12-16T08:57:37Z",
+        "published_on": "2026-10-20",
+        "rank": 8,
+        "thumbnail_url": "https://i.ytimg.com/vi/yak6hSAVO8s/hqdefault.jpg",
+        "title": "Nightcore - E.T. (But it hits hard) (Lyrics)",
+        "url": "https://www.youtube.com/watch?v=yak6hSAVO8s",
+        "video_id": "yak6hSAVO8s",
+        "views": 2841458,
+        "views_gained": 172494,
+        "views_start": 2668964
+      },
+      {
+        "channel_id": "UCVX4_aohMOOC5hbojezKpeQ",
+        "channel_name": "Nightcore Lab",
+        "growth_pct": 0.4,
+        "movement": {
+          "kind": "up",
+          "previous_rank": 10
+        },
+        "observed_end": "2026-12-23T08:40:46Z",
+        "observed_start": "2026-12-16T08:40:16Z",
+        "published_on": "2018-03-01",
+        "rank": 9,
+        "thumbnail_url": "https://i.ytimg.com/vi/LUKH9lwQ300/hqdefault.jpg",
+        "title": "Nightcore - Policeman",
+        "url": "https://www.youtube.com/watch?v=LUKH9lwQ300",
+        "video_id": "LUKH9lwQ300",
+        "views": 44239414,
+        "views_gained": 161099,
+        "views_start": 44078315
+      },
+      {
+        "channel_id": "UCPMhsGX1A6aPmpFPRWJUkag",
+        "channel_name": "Sinnon Nightcore",
+        "growth_pct": 0.2,
+        "movement": {
+          "kind": "down",
+          "previous_rank": 9
+        },
+        "observed_end": "2026-12-23T08:34:18Z",
+        "observed_start": "2026-12-16T08:34:05Z",
+        "published_on": "2019-02-05",
+        "rank": 10,
+        "thumbnail_url": "https://i.ytimg.com/vi/TpIqDm031gg/hqdefault.jpg",
+        "title": "Nightcore - Apollo - (Lyrics)",
+        "url": "https://www.youtube.com/watch?v=TpIqDm031gg",
+        "video_id": "TpIqDm031gg",
+        "views": 79162229,
+        "views_gained": 159900,
+        "views_start": 79002329
+      }
+    ]
+  },
+  "schema_version": 3,
+  "summary": {
+    "biggest_climber": {
+      "from_rank": 24,
+      "id": "UCgUa8N8DPpbh8bPRQuWV6Ew",
+      "name": "Kun • Nightcore",
+      "section": "breakout_channels",
+      "to_rank": 10
+    },
+    "entered": {
+      "breakout_channels": 1,
+      "channels": 0,
+      "growth": 3,
+      "songs": 1
+    }
+  },
+  "timezone": "Europe/Madrid",
+  "window": {
+    "end_date": "2026-12-23",
+    "start_date": "2026-12-16"
+  },
+  "window_days": 7
+}
